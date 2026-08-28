@@ -1,4 +1,4 @@
-# Vulnerability Assessment of Encrypted Archives — John the Ripper
+# Vulnerability Assessment of Encrypted Archives using John the Ripper
 
 **Any Das**
 
